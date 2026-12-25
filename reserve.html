@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reserve a Table - Code Café</title>
+  <link rel="stylesheet" href="css/index.css">
+  <link rel="stylesheet" href="css/reserve.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1 class="logo">☕ Code Café</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="reserve.html">Reserve a Table</a>
+    </nav>
+  </header>
+
+  <main class="reserve-layout">
+    <form id="reserveForm" class="reserve-form">
+      <h2>Reserve a Table</h2>
+
+      <label for="fullName">Full name</label>
+      <input type="text" id="fullName" name="fullName" required>
+
+      <label for="email">Email address</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="date">Reservation date</label>
+      <input type="date" id="date" name="date" required>
+      <p id="dateError" class="error" role="alert" hidden></p>
+
+      <label for="time">Time</label>
+      <select id="time" name="time" required>
+        <option value="" selected>Select a time</option>
+        <option value="2:00 PM">2:00 PM</option>
+        <option value="4:00 PM">4:00 PM</option>
+        <option value="6:00 PM">6:00 PM</option>
+      </select>
+
+      <label for="guests">Number of guests</label>
+      <select id="guests" name="guests" required>
+        <option value="1" selected>1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4 or more">4 or more</option>
+      </select>
+
+      <fieldset>
+        <legend>Seating preference</legend>
+        <label class="radio"><input type="radio" name="seating" value="Quiet zone" checked> Quiet zone</label>
+        <label class="radio"><input type="radio" name="seating" value="Group table"> Group table</label>
+      </fieldset>
+
+      <div class="buttons">
+        <button type="submit" class="btn primary">Confirm reservation</button>
+        <button type="reset" class="btn">Clear</button>
+      </div>
+    </form>
+
+    <aside class="summary" aria-live="polite">
+      <h2>Your Reservation</h2>
+      <dl>
+        <dt>Date</dt><dd id="sumDate"></dd>
+        <dt>Time</dt><dd id="sumTime"></dd>
+        <dt>Guests</dt><dd id="sumGuests"></dd>
+        <dt>Seating</dt><dd id="sumSeating"></dd>
+      </dl>
+    </aside>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Code Café. All rights reserved.</p>
+  </footer>
+
+  <script src="js/cookies.js"></script>
+  <script src="js/reserve.js"></script>
+</body>
+</html>

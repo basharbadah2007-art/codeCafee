@@ -1,0 +1,25 @@
+.reserve-layout { display: grid; grid-template-columns: 2fr 1fr; gap: 24px; align-items: start; }
+.reserve-form, .summary { background: #fff; padding: 22px; border-radius: 12px; box-shadow: 0 2px 8px rgba(0,0,0,.1); }
+.reserve-form h2, .summary h2 { margin-top: 0; }
+
+.reserve-form label { display: block; margin: 14px 0 6px; font-weight: 600; }
+.reserve-form input[type="text"],
+.reserve-form input[type="email"],
+.reserve-form input[type="date"],
+.reserve-form select {
+  width: 100%; padding: 10px; border: 1px solid #c9b29b; border-radius: 8px; font-size: 1rem;
+}
+fieldset { margin: 16px 0 0; border: 1px solid #c9b29b; border-radius: 8px; }
+.reserve-form label.radio { display: inline-block; margin-right: 16px; font-weight: 400; }
+.buttons { display: flex; gap: 10px; margin-top: 20px; flex-wrap: wrap; }
+.error { color: #c0392b; font-weight: 600; margin: 6px 0 0; }
+
+.summary { position: sticky; top: 20px; }
+.summary dt { font-weight: 700; margin-top: 10px; color: #a0522d; }
+.summary dd { margin: 2px 0 0; }
+
+/* Small screens: one column, so the summary appears below the form */
+@media (max-width: 768px) {
+  .reserve-layout { grid-template-columns: 1fr; }
+  .summary { position: static; }
+}

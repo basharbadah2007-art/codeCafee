@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Thank You - Code Café</title>
+  <link rel="stylesheet" href="css/index.css">
+  <link rel="stylesheet" href="css/thanks.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1 class="logo">☕ Code Café</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="reserve.html">Reserve a Table</a>
+    </nav>
+  </header>
+
+  <main class="thanks-main">
+    <section id="confirmed" class="card" hidden>
+      <h2>🎉 Thank you! Your table is reserved.</h2>
+      <dl>
+        <dt>Date</dt><dd id="outDate"></dd>
+        <dt>Time</dt><dd id="outTime"></dd>
+        <dt>Guests</dt><dd id="outGuests"></dd>
+        <dt>Seating</dt><dd id="outSeating"></dd>
+      </dl>
+      <a class="btn primary" href="index.html">Back to Home</a>
+    </section>
+
+    <section id="noBooking" class="card" hidden>
+      <h2>No reservation found</h2>
+      <p>You haven't booked a table yet. Complete the reservation form to get started.</p>
+      <a class="btn primary" href="reserve.html">Go to reservation form</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Code Café. All rights reserved.</p>
+  </footer>
+
+  <script src="js/cookies.js"></script>
+  <script src="js/thanks.js"></script>
+</body>
+</html>

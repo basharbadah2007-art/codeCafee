@@ -1,0 +1,51 @@
+/* دمج: إذا كان لديك index.css من الواجب السابق، انسخ إليه الأجزاء الجديدة (القائمة، المفضلة، الأزرار) */
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;   /* footer reaches bottom on short pages */
+  font-family: "Segoe UI", Tahoma, sans-serif;
+  background: #faf5ef;
+  color: #3b2a20;
+}
+main { flex: 1; padding: 20px; max-width: 1100px; width: 100%; margin: 0 auto; }
+
+.site-header {
+  display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
+  gap: 10px; padding: 14px 24px; background: #4b2e1e; color: #fff;
+}
+.logo { margin: 0; font-size: 1.5rem; }
+.site-header nav a { color: #f3d9b1; margin-left: 16px; text-decoration: none; font-weight: 600; }
+.site-header nav a:hover { text-decoration: underline; }
+
+.site-footer { background: #4b2e1e; color: #f3d9b1; text-align: center; padding: 14px; }
+.site-footer p { margin: 0; }
+
+.hero { text-align: center; padding: 30px 10px; }
+.hero video { max-width: 100%; border-radius: 12px; }
+
+.controls { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 18px; }
+#searchInput { flex: 1 1 220px; padding: 10px 12px; border: 1px solid #c9b29b; border-radius: 8px; font-size: 1rem; }
+.filters { display: flex; gap: 8px; }
+.filter-btn { padding: 10px 16px; border: 1px solid #4b2e1e; background: #fff; color: #4b2e1e; border-radius: 8px; cursor: pointer; }
+.filter-btn.active { background: #4b2e1e; color: #fff; }
+
+.menu-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 20px; }
+.card { background: #fff; border-radius: 12px; padding: 16px; box-shadow: 0 2px 8px rgba(0,0,0,.1); }
+.menu-card img { width: 100%; height: 180px; object-fit: cover; border-radius: 8px; background: #eadbc8; }
+.menu-card h3 { margin: 10px 0 4px; }
+.price { font-weight: 700; color: #a0522d; }
+
+.btn { display: inline-block; padding: 10px 16px; border: 1px solid #4b2e1e; background: #fff; color: #4b2e1e;
+  border-radius: 8px; cursor: pointer; text-decoration: none; font-size: 1rem; }
+.btn.primary { background: #a0522d; border-color: #a0522d; color: #fff; }
+.btn.primary:hover { background: #8a4424; }
+.btn.remove { padding: 6px 12px; background: #c0392b; border-color: #c0392b; color: #fff; }
+
+.message { padding: 10px 14px; background: #fff3cd; border-radius: 8px; }
+.favorites-section { margin-top: 30px; }
+.fav-list { list-style: none; padding: 0; }
+.fav-list li { display: flex; justify-content: space-between; align-items: center; gap: 10px;
+  background: #fff; padding: 10px 14px; margin-bottom: 8px; border-radius: 8px; }

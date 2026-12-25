@@ -1,0 +1,9 @@
+.thanks-main { display: flex; justify-content: center; align-items: center; }
+.thanks-main .card { max-width: 520px; width: 100%; text-align: center; padding: 28px; }
+.thanks-main dl { text-align: left; margin: 20px 0; }
+.thanks-main dt { font-weight: 700; color: #a0522d; margin-top: 10px; }
+.thanks-main dd { margin: 2px 0 0; }
+
+@media (max-width: 480px) {
+  .thanks-main .card { padding: 18px; }
+}
